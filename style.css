@@ -1,0 +1,70 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+main{
+    background-color: bisque;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+}
+
+.card{
+    height: 500px;
+    width: 400px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    flex-direction: column;
+    position: relative;
+   overflow: hidden;
+}
+
+.card> div{
+    position: relative;
+    overflow: hidden;
+}
+.card img{
+    height: 350px;
+    width: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    display: block;
+}
+.card h1{
+    padding:10px 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#love{
+    font-size: 80px;         
+    position: absolute;
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%) scale(0) rotate(-60deg);
+    opacity: 0;
+
+    background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+
+    transition: transform .45s cubic-bezier(.2,1.2,.2,1), opacity .35s;
+    pointer-events: none;
+    z-index: 5;
+    text-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
